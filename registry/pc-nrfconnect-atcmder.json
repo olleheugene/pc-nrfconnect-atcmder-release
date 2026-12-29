@@ -1,0 +1,38 @@
+{
+    "name": "pc-nrfconnect-atcmder",
+    "displayName": "ATCMDer",
+    "description": "ATCMDer - unofficial personal project: serial terminal with predefined and sequential AT commands",
+    "iconUrl": "https://raw.githubusercontent.com/olleheugene/pc-nrfconnect-atcmder-release/main/icon.svg",
+    "releaseNotesUrl": "https://raw.githubusercontent.com/olleheugene/pc-nrfconnect-atcmder-release/main/Changelog.md",
+    "latestVersion": "1.4.1",
+    "versions": {
+        "1.4.1": {
+            "tarballUrl": "https://github.com/olleheugene/pc-nrfconnect-atcmder-release/releases/download/v1.4.1/pc-nrfconnect-atcmder-1.4.1.tgz",
+            "shasum": "6a1a04216ce65b4e244c2751dffa8587961cd376",
+            "publishTimestamp": "2026-12-21T04:34:02.765Z",
+            "nrfutilModules": {
+                "device": [
+                    "2.19.3"
+                ],
+                "mcu-manager": [
+                    "0.12.3"
+                ]
+            },
+            "nrfutilCore": "8.1.1"
+        },
+        "1.4.0": {
+            "tarballUrl": "https://github.com/olleheugene/pc-nrfconnect-atcmder-release/releases/download/v1.4.0/pc-nrfconnect-atcmder-1.4.0.tgz",
+            "shasum": "c69594462ec973fe2b16769e076b024d4142b798",
+            "publishTimestamp": "2026-12-20T06:13:04.000Z",
+            "nrfutilModules": {
+                "device": [
+                    "2.19.3"
+                ],
+                "mcu-manager": [
+                    "0.12.3"
+                ]
+            },
+            "nrfutilCore": "8.1.1"
+        }
+    }
+}
