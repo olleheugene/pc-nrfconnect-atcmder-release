@@ -1,6 +1,6 @@
 {
-    "name": "eugene",
-    "description": "Apps of Eugene Yu",
+    "name": "eugene-atcmder",
+    "description": "ATCMDer - serial terminal with predefined and sequential AT commands",
     "apps": [
         "https://raw.githubusercontent.com/olleheugene/pc-nrfconnect-atcmder-release/main/registry/pc-nrfconnect-atcmder.json"
     ]
