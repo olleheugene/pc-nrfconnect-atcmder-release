@@ -1,6 +1,6 @@
 ## 1.4.2
 
--   Terminal: scrolling up stops the view from following the output. New text is still added, and the view stays where it is until you scroll to the bottom again or press **Scroll to bottom**.
+-   Terminal: scrolling up (mouse wheel, trackpad or scrollbar) stops the view from following the output. New text is still added, and the view stays where it is until you scroll to the bottom again or press **Scroll to bottom**. While the scrollbar is dragged, the output is held back until the mouse button is released.
 -   The packages are published in https://github.com/olleheugene/pc-nrfconnect-atcmder-release (the source code is not public). **Existing installations:** the update from the old address does not work any more; install ATCMDer again with the new source (see the README there), or download the package from its Releases.
 -   ATCMDer says that it is a personal project and not an official Nordic Semiconductor tool: a note in the ABOUT and HELP tabs, in the README and in the app description.
 
