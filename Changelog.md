@@ -1,3 +1,9 @@
+## 1.4.3
+
+-   Serial port: when the selected device has one serial port it is selected at once; with two or more ports **Select a serial port** is shown until you choose one.
+-   **Scroll to bottom** changes colour, like **Clear Terminal**, while the terminal is scrolled up.
+-   The app description in the launcher list no longer says "unofficial personal project"; the notice stays in the READMEs and in the ABOUT and HELP tabs.
+
 ## 1.4.2
 
 -   Terminal: scrolling up (mouse wheel, trackpad or scrollbar) stops the view from following the output. New text is still added, and the view stays where it is until you scroll to the bottom again or press **Scroll to bottom**. While the scrollbar is dragged, the output is held back until the mouse button is released.
