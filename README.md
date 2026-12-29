@@ -35,7 +35,7 @@ Requires nRF Connect for Desktop 5.2.0 or newer and an internet connection. The 
 
 ## Use
 
-1. Select a device with the device selector (top left). The serial port is chosen for you; if the device has several ports the first one is selected, and you can change it under **Serial Port**.
+1. Select a device with the device selector (top left). If the device has one serial port it is selected for you; with two or more ports choose one under **Serial Port** ("Select a serial port").
 2. Press **Connect**.
 3. Type a command in the input line of the TERMINAL tab and press Enter, or click **Send** on a slot.
 4. Check several slots (click their numbers) and press **Sequential** to send them one after another.
