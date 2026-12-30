@@ -31,7 +31,7 @@ Requires nRF Connect for Desktop 5.2.0 or newer and an internet connection. The 
     https://raw.githubusercontent.com/olleheugene/pc-nrfconnect-atcmder-release/main/source.json
     ```
 
-3. The source is listed as `eugene-atcmder`. Find **ATCMDer** in the app list and click **Install**, then **Open**.
+3. The source is listed as `atcmder`. Find **ATCMDer** in the app list and click **Install**, then **Open**.
 
 ## Use
 
