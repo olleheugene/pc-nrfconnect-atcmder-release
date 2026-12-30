@@ -2,7 +2,6 @@
 
 -   Serial port: when the selected device has one serial port it is selected at once; with two or more ports **Select a serial port** is shown until you choose one.
 -   **Scroll to bottom** changes colour, like **Clear Terminal**, while the terminal is scrolled up.
--   The app description in the launcher list no longer says "unofficial personal project"; the notice stays in the READMEs and in the ABOUT and HELP tabs.
 
 ## 1.4.2
 
