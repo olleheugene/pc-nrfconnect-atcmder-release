@@ -8,8 +8,8 @@
     "versions": {
         "1.4.3": {
             "tarballUrl": "https://github.com/olleheugene/pc-nrfconnect-atcmder-release/releases/download/v1.4.3/pc-nrfconnect-atcmder-1.4.3.tgz",
-            "shasum": "04df8f7ae77d006f11974d6c6ad7271cc204d73a",
-            "publishTimestamp": "2026-12-30T00:00:01.375Z",
+            "shasum": "9ad002f52098d449816ac8a64ab8879dc59a15ca",
+            "publishTimestamp": "2026-12-30T01:41:19.632Z",
             "nrfutilModules": {
                 "device": [
                     "2.19.3"
