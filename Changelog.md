@@ -2,6 +2,7 @@
 
 -   Serial port: when the selected device has one serial port it is selected at once; with two or more ports **Select a serial port** is shown until you choose one.
 -   **Scroll to bottom** changes colour, like **Clear Terminal**, while the terminal is scrolled up.
+-   The source is now named `atcmder` (it was `eugene-atcmder`). **Existing installations from the source:** remove the old source in Settings > App sources, add the source again and reinstall ATCMDer.
 
 ## 1.4.2
 
